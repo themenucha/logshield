@@ -36,9 +36,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/logshield/logshield"
-Repository = "https://github.com/logshield/logshield"
-Issues = "https://github.com/logshield/logshield/issues"
+Homepage = "https://github.com/themenucha/logshield"
+Repository = "https://github.com/themenucha/logshield"
+Issues = "https://github.com/themenucha/logshield/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["logshield"]
