@@ -3,7 +3,7 @@
 Requires Python 3.10 or newer. No runtime dependencies.
 
 ```bash
-pip install logshield
+pip install logshield-py
 ```
 
 From a source checkout:
