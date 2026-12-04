@@ -3,8 +3,10 @@
 Requires Python 3.10 or newer. No runtime dependencies.
 
 ```bash
-pip install logshield-py
+pip install git+https://github.com/themenucha/logshield.git
 ```
+
+A PyPI release under the name `logshield-py` is planned but deferred; until then, install from GitHub as above.
 
 From a source checkout:
 

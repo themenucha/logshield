@@ -23,8 +23,10 @@ No third-party runtime dependencies. Python 3.10+. MIT licensed.
 ## Installation
 
 ```bash
-pip install logshield-py
+pip install git+https://github.com/themenucha/logshield.git
 ```
+
+A PyPI release under the name `logshield-py` is planned but deferred; until then, install from GitHub as above (or `pip install .` from a source checkout).
 
 > **Name note:** an unrelated `logshield` package exists on PyPI (a cloud-API CLI). This library publishes as **`logshield-py`** and has no affiliation with it — it runs fully locally with zero runtime dependencies.
 
