@@ -28,6 +28,6 @@ jobs:
       - name: Type check
         run: mypy logshield
       - name: Test with coverage
-        run: pytest --cov=logshield --cov-report=term-missing --cov-fail-under=85
+        run: pytest --cov=logshield --cov-report=term-missing --cov-fail-under=90
       - name: Build distributions
         run: python -m build
